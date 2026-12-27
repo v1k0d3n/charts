@@ -10,9 +10,9 @@ entries:
           url: https://github.com/grafana/grafana
     apiVersion: v2
     appVersion: 12.0.2
-    created: "2026-12-20T02:11:09.170146956Z"
+    created: "2026-12-27T02:11:52.643444084Z"
     description: Custom grafana-srsran chart packaged by Brandon B. Jozsa
-    digest: 4dc213400eb2a494819ddab9d3e2ed53869f0805d51829e8d51ddf89c086997a
+    digest: 8131dcc6bed4a81a67ec536e88ae0d51b23d4dde77b9aaccbd42f6341003f9d8
     home: https://grafana.com
     icon: https://artifacthub.io/image/b4fed1a7-6c8f-4945-b99d-096efa3e4116
     keywords:
@@ -43,7 +43,7 @@ entries:
   grafana-deployment:
   - apiVersion: v2
     appVersion: 9.2.10
-    created: "2026-12-20T02:11:09.174561142Z"
+    created: "2026-12-27T02:11:52.647831791Z"
     dependencies:
     - alias: grafana
       name: grafana
@@ -58,7 +58,7 @@ entries:
       repository: https://srsran.github.io/srsRAN_Project_helm/
       version: 1.0.0
     description: Custom grafana-srsran chart packaged by Brandon B. Jozsa
-    digest: 37c212d52e7daf71aa4b582ada1eb6d8d00e63779e7b2cadcd6ae1a1ec543502
+    digest: a46222784ecb9749579e256e61685b87206869d0fc3944fac144c8a57d41570c
     name: grafana-deployment
     type: application
     urls:
@@ -67,9 +67,9 @@ entries:
   influxdb3:
   - apiVersion: v2
     appVersion: 3.1.0-core
-    created: "2026-12-20T02:11:09.174826208Z"
+    created: "2026-12-27T02:11:52.648120981Z"
     description: Custom srsran-influxdb chart packaged by Brandon B. Jozsa
-    digest: e40c3e1093fce284e764d53a44239b87e48adbfca82caac7a6967dee9cc3dc6c
+    digest: 4c3dead0f73e2b307f48c65440760dd7f838806da7b937618b966d0a8ab2e522
     name: influxdb3
     type: application
     urls:
@@ -78,9 +78,9 @@ entries:
   kubevirt-redfish:
   - apiVersion: v2
     appVersion: v0.2.3-f87ff92
-    created: "2026-12-20T02:11:09.165193964Z"
+    created: "2026-12-27T02:11:52.637961619Z"
     description: Custom kubevirt-redfish chart with enhanced features
-    digest: 70d3d4d76f53cad64954fa72b61901313c93b89f96660ea80ce8dcc63d740cd9
+    digest: 29fb40131f2d55b32c2549dd8e7aca06e8976a01eab8fca184c943c972e9833c
     home: https://github.com/kubevirt/kubevirt-redfish
     icon: https://raw.githubusercontent.com/kubevirt/kubevirt/main/logo/kubevirt-logo.png
     keywords:
@@ -100,7 +100,7 @@ entries:
     version: 0.2.3
   - apiVersion: v2
     appVersion: v0.2.2-fee285c
-    created: "2026-12-20T02:11:09.164295251Z"
+    created: "2026-12-27T02:11:52.637085061Z"
     description: Custom kubevirt-redfish chart with enhanced features
     digest: f92a679f2429e94df4a1ab8297bc3d749a3f08d365d78d4eb158d032dbdf33ea
     home: https://github.com/kubevirt/kubevirt-redfish
@@ -122,7 +122,7 @@ entries:
     version: 0.2.2
   - apiVersion: v2
     appVersion: v0.2.1-fee285c1
-    created: "2026-12-20T02:11:09.163343539Z"
+    created: "2026-12-27T02:11:52.636228381Z"
     description: Custom kubevirt-redfish chart with enhanced features
     digest: 1fa72f48e13575ed80c5c13f1f4f1f2ff71721d1594a76427ddf83ec9a9fe6ee
     home: https://github.com/kubevirt/kubevirt-redfish
@@ -144,7 +144,7 @@ entries:
     version: 0.2.1-fee285c1
   - apiVersion: v2
     appVersion: v0.2.1
-    created: "2026-12-20T02:11:09.162457249Z"
+    created: "2026-12-27T02:11:52.635336164Z"
     description: A Helm chart that provides a Redfish API server for KubeVirt VMs
     digest: a243ba0c35b589e0a20e2919b2dab65cf139fe84914de110d6e90817200342bf
     home: https://github.com/kubevirt/kubevirt-redfish
@@ -166,7 +166,7 @@ entries:
     version: 0.2.1-73abb30
   - apiVersion: v2
     appVersion: v0.2.0
-    created: "2026-12-20T02:11:09.161544539Z"
+    created: "2026-12-27T02:11:52.63442953Z"
     description: A Helm chart that provides a Redfish API server for KubeVirt VMs
     digest: 0e736215a0a05dafd5702e6093400c2d0050174d69477d5b664d048ee79de925
     home: https://github.com/kubevirt/kubevirt-redfish
@@ -189,9 +189,9 @@ entries:
   linuxptp:
   - apiVersion: v2
     appVersion: 4.4.0
-    created: "2026-12-20T02:11:09.176194691Z"
+    created: "2026-12-27T02:11:52.64870887Z"
     description: Custom srsran-ptp chart packaged by Brandon B. Jozsa
-    digest: f8efefecf725847d6d4fc9dbd438f3267febc19746e4501da68634f1b77a66de
+    digest: a16b94df49d8cf8d90fd15a49f6881b4f13e62e0e8b30de2cfebe843ee8e0dba
     home: https://linuxptp.nwtime.org/
     icon: https://linuxptp.nwtime.org/images/logo.png
     keywords:
@@ -211,9 +211,9 @@ entries:
   metrics-server:
   - apiVersion: v2
     appVersion: 2024.10.0
-    created: "2026-12-20T02:11:09.176532133Z"
+    created: "2026-12-27T02:11:52.648978774Z"
     description: Custom srsran-metrics-server chart packaged by Brandon B. Jozsa
-    digest: 58779f0e79a37949dbb3d15ec7a715dae9272ed3be61774125ae3a4515df2af4
+    digest: c05b5cbe99ef0dc35ee479f0b7b738e7af68e28fb69ac5e45466c26a78615541
     name: metrics-server
     type: application
     urls:
@@ -222,9 +222,9 @@ entries:
   ocp-on-cnv:
   - apiVersion: v2
     appVersion: v0.1.1-ac971ff
-    created: "2026-12-20T02:11:09.166774313Z"
+    created: "2026-12-27T02:11:52.639047337Z"
     description: 'Deprecated: VMs w/Fakefish for ZTP testing'
-    digest: 47deb0837676ea25a6689bc2eda018746eca4e540ee4233033a4d02beb3d676c
+    digest: 78383d43154a1b401d425aba7e708a37fb5835303a22bc67ce2d712d9606bed8
     name: ocp-on-cnv
     type: application
     urls:
@@ -232,7 +232,7 @@ entries:
     version: 0.1.1
   - apiVersion: v2
     appVersion: "1.0"
-    created: "2026-12-20T02:11:09.165919663Z"
+    created: "2026-12-27T02:11:52.638698035Z"
     description: This helm chart can be used to deploy OpenShift on top of OpenShift
       Virtualization using OpenShift's BMO and Fakefish.
     digest: aef476a611be690d3e86a45532ace9bd57fca4981cc0ee20df300efcfb5d65e8
@@ -243,7 +243,7 @@ entries:
     version: 0.1.0
   - apiVersion: v2
     appVersion: v0.1.0-ac971ff
-    created: "2026-12-20T02:11:09.165553177Z"
+    created: "2026-12-27T02:11:52.638327142Z"
     description: 'Deprecated: VMs w/Fakefish for ZTP testing'
     digest: 7943b24d547a92c0209cda5293ed98a3d9aaadb26dc569003a01feba65527a45
     name: ocp-on-cnv
@@ -254,9 +254,9 @@ entries:
   onap-smo-lite:
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-20T02:11:09.1777374Z"
+    created: "2026-12-27T02:11:52.650147477Z"
     description: Custom srsran onap-smo-lite chart packaged by Brandon B. Jozsa
-    digest: a264d152efef7c9880ca0630296cf7ba846c100b1aa091c2efa469f71fce469a
+    digest: 691afd337fed23b0ad2ea63582a9235720e63e522bdc963569498cff856a0120
     name: onap-smo-lite
     type: application
     urls:
@@ -265,9 +265,9 @@ entries:
   rt-tests:
   - apiVersion: v2
     appVersion: "2.8"
-    created: "2026-12-20T02:11:09.178765065Z"
+    created: "2026-12-27T02:11:52.651167423Z"
     description: Custom srsran-test chart packaged by Brandon B. Jozsa
-    digest: 8e12bb64fcb59dc0fdf4c842a55678f8bb883cf287af6c10271713a5e8a4926d
+    digest: bccb28a202bdf98a11e7d9b66bdb3ec50fec019e9490861ae1d8be7f8e3b1eb2
     home: https://wiki.linuxfoundation.org/realtime/documentation/howto/tools/rt-tests
     icon: https://wiki.linuxfoundation.org/_media/wiki/logo.png
     keywords:
@@ -284,9 +284,9 @@ entries:
   ru-emulator:
   - apiVersion: v2
     appVersion: 2024.10.0
-    created: "2026-12-20T02:11:09.179107927Z"
+    created: "2026-12-27T02:11:52.651810945Z"
     description: Custom srsran-emulator chart packaged by Brandon B. Jozsa
-    digest: 4646d365ec7e251a9f2dd327cbd5730c52891d8d807f9c5e1ced99aeb561dd0a
+    digest: c1e74981002d010fe60d3df2d58e5f034ecf595426803eef322efd7f940f3297
     name: ru-emulator
     type: application
     urls:
@@ -295,9 +295,9 @@ entries:
   srsran-cu-du:
   - apiVersion: v2
     appVersion: "25.04"
-    created: "2026-12-20T02:11:09.178475372Z"
+    created: "2026-12-27T02:11:52.65087171Z"
     description: Custom srsran-project chart packaged by Brandon B. Jozsa
-    digest: 31d202ff3324deb61b8cda45a2103acc1ebebdac0876d13514f673f047be572a
+    digest: eabba721b426fbb0c81dacf7fe04a6cf7dff10137cb3cb6b374de17ecfffbd50
     home: https://docs.srsran.com/projects/project/en/latest/
     icon: https://docs.srsran.com/en/latest/_static/logo.png
     keywords:
@@ -318,9 +318,9 @@ entries:
   tuned:
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-20T02:11:09.179376059Z"
+    created: "2026-12-27T02:11:52.652525595Z"
     description: Custom srsran-tuned chart packaged by Brandon B. Jozsa
-    digest: 9bcb7b932092fb085ebf23770c537b243ef470c37b70bbeecc861ab1c034ce9b
+    digest: 52446e2ff16209d4864faaeb21bfa741b8130ac945968f3f7b4b0259ea229227
     name: tuned
     type: application
     urls:
@@ -329,10 +329,10 @@ entries:
   vms-on-ocpv:
   - apiVersion: v2
     appVersion: v0.1.1-ff18cb3
-    created: "2026-12-20T02:11:09.179935917Z"
+    created: "2026-12-27T02:11:52.653238396Z"
     description: Simple OpenShift Virtualization chart, typically used for kubevirt-redfish
       testing
-    digest: e295735193cb54cd48ef3e3cfa62fe9a550f4026d088b3823b3aa110709962fe
+    digest: 9ec7416fa2c02c45596053809bf83aeddf35004c1004706a0df809688fde56b0
     home: https://github.com/v1k0d3n/vms-on-ocpv
     keywords:
     - kubevirt
@@ -351,7 +351,7 @@ entries:
     version: 0.1.1
   - apiVersion: v2
     appVersion: v0.1.0-ff18cb3
-    created: "2026-12-20T02:11:09.179660742Z"
+    created: "2026-12-27T02:11:52.652921464Z"
     description: Simple OpenShift Virtualization chart, typically used for kubevirt-redfish
       testing
     digest: ffa58bbbb5c0bed7cc7d92337035c1f0bdeb6d5d8a9e3cdfa9207edd44609bf2
@@ -371,4 +371,4 @@ entries:
     urls:
     - https://v1k0d3n.github.io/charts/vms-on-ocpv/vms-on-ocpv-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-20T02:11:09.160345153Z"
+generated: "2026-12-27T02:11:52.633269282Z"
